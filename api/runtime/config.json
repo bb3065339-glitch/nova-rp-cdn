@@ -12,7 +12,7 @@
   },
   "urls": {
     "URL_HOST": "https://github.com/bb3065339-glitch/nova-rp-cdn/releases/download/files-900",
-    "URL_UPDATE": "https://raw.githubusercontent.com/bb3065339-glitch/nova-rp-cdn/main/api/update/${version}/update_${version}.json",
+    "URL_UPDATE": "https://raw.githubusercontent.com/bb3065339-glitch/nova-rp-cdn/main/api/update/705/update_705.json",
     "URL_NEWS": "news.json",
     "URL_HELP": "help.json",
     "URL_SITE": "https://raw.githubusercontent.com/bb3065339-glitch/nova-rp-cdn/main/api/runtime"
