@@ -1,0 +1,21 @@
+{
+  "config_version": 1,
+  "apk": {
+    "version": 0,
+    "str": "",
+    "path": "",
+    "auto_update": true,
+    "manual_update": true,
+    "manual_update_url": "",
+    "url": "",
+    "patches": {}
+  },
+  "urls": {
+    "URL_HOST": "https://github.com/bb3065339-glitch/nova-rp-cdn/releases/download/files-900",
+    "URL_UPDATE": "https://raw.githubusercontent.com/bb3065339-glitch/nova-rp-cdn/main/api/update/${version}/update_${version}.json",
+    "URL_NEWS": "news.json",
+    "URL_HELP": "help.json",
+    "URL_SITE": "https://raw.githubusercontent.com/bb3065339-glitch/nova-rp-cdn/main/api/runtime"
+  },
+  "msgs": []
+}
