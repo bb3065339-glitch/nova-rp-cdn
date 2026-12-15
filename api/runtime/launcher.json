@@ -1,12 +1,1 @@
-{
-  "version": "",
-  "versionCode": 0,
-  "tag": "",
-  "name": "",
-  "published_at": "",
-  "size": 0,
-  "sha256": "",
-  "url": "",
-  "release_url": "",
-  "notes": ""
-}
+{"version":"1.0.0-nova2013","versionCode":2013,"tag":"nova2013","name":"NEXORA RP 2013","published_at":"2026-12-15T00:22:00Z","size":170895634,"sha256":"c18c49db09bcda2aa0e4d5a6d06d36a327b13603e87f691af5befe39c85e0a99","url":"https://nova-rp-app.web.app/NOVA-RP-2013.bin","release_url":"","notes":""}
