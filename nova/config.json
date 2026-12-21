@@ -1,56 +1,57 @@
 {
- "ok": true,
- "version": 2264,
- "patches": [
-  {
-   "to": 2260,
-   "url": "https://bb3065339-glitch.github.io/nova-rp-cdn/nova/nova-2251-to-2260.hvp",
-   "size": 5901310,
-   "size_base": 165358943,
-   "size_out": 167498234,
-   "sha256": "84b35055ef67bcec538873aae57b544d1f58477ebaaad9b6dedfe2a218983c89",
-   "sha256_base": "b3a85d5caf23b588f2d307d5596fd112dda580d2c240d7de54b8ec1444a71298",
-   "sha256_out": "28d21d6905ddef7ca8dcf5a227824065818b394218b3943f9c05c8093c693013"
-  },
-  {
-   "to": 2261,
-   "url": "https://bb3065339-glitch.github.io/nova-rp-cdn/nova/nova-2260-to-2261.hvp",
-   "size": 3841103,
-   "size_base": 167498234,
-   "size_out": 167498234,
-   "sha256": "abb50afb2ee318f58a50e94e900398791281792e0a7e2e52423ff296a112bd3b",
-   "sha256_base": "28d21d6905ddef7ca8dcf5a227824065818b394218b3943f9c05c8093c693013",
-   "sha256_out": "d20ef157ad2167c7d0f9c73df3ac2420242d38c9a46a225b8554f29d71055210"
-  },
-  {
-   "to": 2262,
-   "url": "https://bb3065339-glitch.github.io/nova-rp-cdn/nova/nova-2261-to-2262.hvp",
-   "size": 3816602,
-   "size_base": 167498234,
-   "size_out": 167498234,
-   "sha256": "447e7273b9efe21d356ca5c285239694a5f73a5d44a46e6eb01d5c86eabcfff6",
-   "sha256_base": "d20ef157ad2167c7d0f9c73df3ac2420242d38c9a46a225b8554f29d71055210",
-   "sha256_out": "cd3d54719e7c09285cfe52a83f2d73975ee3d41dda1506d33306e60b0a44b57a"
-  },
-  {
-   "to": 2263,
-   "url": "https://bb3065339-glitch.github.io/nova-rp-cdn/nova/nova-2262-to-2263.hvp",
-   "size": 3801659,
-   "size_base": 167498234,
-   "size_out": 167498234,
-   "sha256": "cba80e773a2827dc26e68eebca61e22f9ea1fde24248000d6c3803d30135dcb0",
-   "sha256_base": "cd3d54719e7c09285cfe52a83f2d73975ee3d41dda1506d33306e60b0a44b57a",
-   "sha256_out": "0bad89d52c4296fcbebf2c3111fb870d3f997ba65e7e83cf831fa0f3943d1869"
-  },
-  {
-   "to": 2264,
-   "url": "https://bb3065339-glitch.github.io/nova-rp-cdn/nova/nova-2263-to-2264.hvp",
-   "size": 3786487,
-   "size_base": 167498234,
-   "size_out": 167498234,
-   "sha256": "83517a49436df3bd0f9e9c5d155dac681f7bdde190354a1dc6e93205233a8d61",
-   "sha256_base": "0bad89d52c4296fcbebf2c3111fb870d3f997ba65e7e83cf831fa0f3943d1869",
-   "sha256_out": "c291e4abdc519ab9a0305d88899fba2685255299a8f91333b9b03c22279b8576"
+ "apk": {
+  "version": 2264,
+  "patches": {
+   "2251": {
+    "to": 2260,
+    "url": "https://bb3065339-glitch.github.io/nova-rp-cdn/nova/nova-2251-to-2260.hvp",
+    "size": 5901310,
+    "size_base": 165358943,
+    "size_out": 167498234,
+    "sha256": "84b35055ef67bcec538873aae57b544d1f58477ebaaad9b6dedfe2a218983c89",
+    "sha256_base": "b3a85d5caf23b588f2d307d5596fd112dda580d2c240d7de54b8ec1444a71298",
+    "sha256_out": "28d21d6905ddef7ca8dcf5a227824065818b394218b3943f9c05c8093c693013"
+   },
+   "2260": {
+    "to": 2261,
+    "url": "https://bb3065339-glitch.github.io/nova-rp-cdn/nova/nova-2260-to-2261.hvp",
+    "size": 3841103,
+    "size_base": 167498234,
+    "size_out": 167498234,
+    "sha256": "abb50afb2ee318f58a50e94e900398791281792e0a7e2e52423ff296a112bd3b",
+    "sha256_base": "28d21d6905ddef7ca8dcf5a227824065818b394218b3943f9c05c8093c693013",
+    "sha256_out": "d20ef157ad2167c7d0f9c73df3ac2420242d38c9a46a225b8554f29d71055210"
+   },
+   "2261": {
+    "to": 2262,
+    "url": "https://bb3065339-glitch.github.io/nova-rp-cdn/nova/nova-2261-to-2262.hvp",
+    "size": 3816602,
+    "size_base": 167498234,
+    "size_out": 167498234,
+    "sha256": "447e7273b9efe21d356ca5c285239694a5f73a5d44a46e6eb01d5c86eabcfff6",
+    "sha256_base": "d20ef157ad2167c7d0f9c73df3ac2420242d38c9a46a225b8554f29d71055210",
+    "sha256_out": "cd3d54719e7c09285cfe52a83f2d73975ee3d41dda1506d33306e60b0a44b57a"
+   },
+   "2262": {
+    "to": 2263,
+    "url": "https://bb3065339-glitch.github.io/nova-rp-cdn/nova/nova-2262-to-2263.hvp",
+    "size": 3801659,
+    "size_base": 167498234,
+    "size_out": 167498234,
+    "sha256": "cba80e773a2827dc26e68eebca61e22f9ea1fde24248000d6c3803d30135dcb0",
+    "sha256_base": "cd3d54719e7c09285cfe52a83f2d73975ee3d41dda1506d33306e60b0a44b57a",
+    "sha256_out": "0bad89d52c4296fcbebf2c3111fb870d3f997ba65e7e83cf831fa0f3943d1869"
+   },
+   "2263": {
+    "to": 2264,
+    "url": "https://bb3065339-glitch.github.io/nova-rp-cdn/nova/nova-2263-to-2264.hvp",
+    "size": 3786487,
+    "size_base": 167498234,
+    "size_out": 167498234,
+    "sha256": "83517a49436df3bd0f9e9c5d155dac681f7bdde190354a1dc6e93205233a8d61",
+    "sha256_base": "0bad89d52c4296fcbebf2c3111fb870d3f997ba65e7e83cf831fa0f3943d1869",
+    "sha256_out": "c291e4abdc519ab9a0305d88899fba2685255299a8f91333b9b03c22279b8576"
+   }
   }
- ]
+ }
 }
