@@ -1,6 +1,6 @@
 {
  "ok": true,
- "version": 2262,
+ "version": 2263,
  "patches": [
   {
    "to": 2260,
@@ -31,6 +31,16 @@
    "sha256": "447e7273b9efe21d356ca5c285239694a5f73a5d44a46e6eb01d5c86eabcfff6",
    "sha256_base": "d20ef157ad2167c7d0f9c73df3ac2420242d38c9a46a225b8554f29d71055210",
    "sha256_out": "cd3d54719e7c09285cfe52a83f2d73975ee3d41dda1506d33306e60b0a44b57a"
+  },
+  {
+   "to": 2263,
+   "url": "https://bb3065339-glitch.github.io/nova-rp-cdn/nova/nova-2262-to-2263.hvp",
+   "size": 3801659,
+   "size_base": 167498234,
+   "size_out": 167498234,
+   "sha256": "cba80e773a2827dc26e68eebca61e22f9ea1fde24248000d6c3803d30135dcb0",
+   "sha256_base": "cd3d54719e7c09285cfe52a83f2d73975ee3d41dda1506d33306e60b0a44b57a",
+   "sha256_out": "0bad89d52c4296fcbebf2c3111fb870d3f997ba65e7e83cf831fa0f3943d1869"
   }
  ]
 }
