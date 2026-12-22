@@ -1,6 +1,6 @@
 {
  "apk": {
-  "version": 2276,
+  "version": 2277,
   "patches": {
    "2251": {
     "to": 2260,
@@ -141,6 +141,16 @@
     "sha256": "89fecf9ff0916f982695799e509d66e262fb2b1a81967a425a6013e3f5391604",
     "sha256_base": "1b9ddb1a8a7d541ef3c4c04d6df4076c97470c76d4e8e0728731f7804cd06844",
     "sha256_out": "952ef85ebfa5d4e46c4dcecce6f0da8a1613bcc66e5b8a732f6b0413a9dc94b3"
+   },
+   "2276": {
+    "to": 2277,
+    "url": "https://bb3065339-glitch.github.io/nova-rp-cdn/nova/nova-2276-to-2277.hvp",
+    "size": 1821090,
+    "size_base": 166757403,
+    "size_out": 166757403,
+    "sha256": "19a05b605704e85615c95f1eb05b6a5460cfc852bf4e049c1cf8dcdf98a97360",
+    "sha256_base": "952ef85ebfa5d4e46c4dcecce6f0da8a1613bcc66e5b8a732f6b0413a9dc94b3",
+    "sha256_out": "b3d50748839bb2ef5cd76f3ac6cbafb3ef0e83fccac4f3cbbd5aa18f08650e54"
    }
   }
  }
