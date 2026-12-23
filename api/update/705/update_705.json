@@ -577,12 +577,12 @@
 "name": "font1.png",
 "path": "samp/textures/font1.png",
 "version": 420,
-"update_type": "exists",
+"update_type": "strong",
 "texture": "",
 "archive": "",
-"size": 117411,
-"load_size": 117411,
-"hash": "2B543891"
+"size": 77829,
+"load_size": 77829,
+"hash": "24D20DAC"
 },
 {
 "name": "font2.png",
