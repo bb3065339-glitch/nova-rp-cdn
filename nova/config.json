@@ -1,6 +1,6 @@
 {
  "apk": {
-  "version": 2292,
+  "version": 2296,
   "patches": {
    "2251": {
     "to": 2260,
