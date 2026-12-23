@@ -1,1 +1,36 @@
-{"config_version":1,"apk":{"version":2292,"str":"1.0.0-nova2013","path":"https://nova-rp-app.web.app/NOVA-RP-2013.bin","auto_update":false,"manual_update":true,"manual_update_url":"https://nova-rp-app.web.app/NOVA-RP-2013.bin","url":"https://nova-rp-app.web.app/NOVA-RP-2013.bin"},"urls":{"URL_HOST":"https://igta-online.my-fastdl.com/ONLINERP/prod/files","URL_UPDATE":"https://bb3065339-glitch.github.io/nova-rp-cdn/api/update/705/update_705.json","URL_NEWS":"api/runtime/news.json","URL_HELP":"help.json","URL_ONLINE_API":"https://api.onlinerp.com/v1/servers","URL_DONATE_API":"https://api.gta-mobile.ru/oldAPI/donate_api.php","URL_SITE":"https://bb3065339-glitch.github.io/nova-rp-cdn","URL_VK":"https://bb3065339-glitch.github.io/nova-rp-cdn","URL_YOUTUBE":"https://bb3065339-glitch.github.io/nova-rp-cdn","URL_INSTAGRAM":"https://bb3065339-glitch.github.io/nova-rp-cdn","URL_SUPPORT":"https://bb3065339-glitch.github.io/nova-rp-cdn","URL_TELEGRAM":"https://bb3065339-glitch.github.io/nova-rp-cdn","URL_SHOP":"https://bb3065339-glitch.github.io/nova-rp-cdn"},"msgs":[],"_admin":{"maintenance":{"enabled":false,"title":"السيرفر تحت الصيانة","text":"نعتذر، صيانة حالياً","button":"تم"}}}
+{
+  "config_version": 1,
+  "apk": {
+    "version": 2292,
+    "str": "1.0.0-nova2292",
+    "path": "https://bb3065339-glitch.github.io/nova-rp-cdn/NOVA-RP-2292.bin",
+    "auto_update": false,
+    "manual_update": false,
+    "manual_update_url": "https://bb3065339-glitch.github.io/nova-rp-cdn/NOVA-RP-2292.bin",
+    "url": "https://bb3065339-glitch.github.io/nova-rp-cdn/NOVA-RP-2292.bin"
+  },
+  "urls": {
+    "URL_HOST": "https://nova-rp-files.bb3065339.workers.dev",
+    "URL_UPDATE": "https://bb3065339-glitch.github.io/nova-rp-cdn/api/update/${version}/update_${version}.json",
+    "URL_NEWS": "api/runtime/news.json",
+    "URL_HELP": "help.json",
+    "URL_ONLINE_API": "https://api.onlinerp.com/v1/servers",
+    "URL_DONATE_API": "https://api.gta-mobile.ru/oldAPI/donate_api.php",
+    "URL_SITE": "https://bb3065339-glitch.github.io/nova-rp-cdn",
+    "URL_VK": "https://bb3065339-glitch.github.io/nova-rp-cdn",
+    "URL_YOUTUBE": "https://bb3065339-glitch.github.io/nova-rp-cdn",
+    "URL_INSTAGRAM": "https://bb3065339-glitch.github.io/nova-rp-cdn",
+    "URL_SUPPORT": "https://bb3065339-glitch.github.io/nova-rp-cdn",
+    "URL_TELEGRAM": "https://bb3065339-glitch.github.io/nova-rp-cdn",
+    "URL_SHOP": "https://bb3065339-glitch.github.io/nova-rp-cdn"
+  },
+  "msgs": [],
+  "_admin": {
+    "maintenance": {
+      "enabled": false,
+      "title": "السيرفر تحت الصيانة",
+      "text": "نعتذر، صيانة حالياً",
+      "button": "تم"
+    }
+  }
+}
