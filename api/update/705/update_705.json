@@ -1031,9 +1031,9 @@
 "update_type": "strong",
 "texture": "dxt",
 "archive": "",
-"size": 7574400,
-"load_size": 7574400,
-"hash": "5F328CD3"
+"size": 7556472,
+"load_size": 7556472,
+"hash": "CCE970A2"
 },
 {
 "name": "txd.dxt.tmb",
@@ -1053,9 +1053,9 @@
 "update_type": "strong",
 "texture": "dxt",
 "archive": "",
-"size": 2384,
-"load_size": 2384,
-"hash": "34456045"
+"size": 2392,
+"load_size": 2392,
+"hash": "61EA8DCC"
 },
 {
 "name": "txd.etc.dat",
