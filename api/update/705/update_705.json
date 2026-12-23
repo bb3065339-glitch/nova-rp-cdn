@@ -1028,12 +1028,12 @@
 "name": "txd.dxt.dat",
 "path": "texdb/txd/txd.dxt.dat",
 "version": 420,
-"update_type": "exists",
+"update_type": "strong",
 "texture": "dxt",
 "archive": "",
-"size": 7625578,
-"load_size": 7625578,
-"hash": "48D1C13F"
+"size": 7574400,
+"load_size": 7574400,
+"hash": "5F328CD3"
 },
 {
 "name": "txd.dxt.tmb",
@@ -1050,12 +1050,12 @@
 "name": "txd.dxt.toc",
 "path": "texdb/txd/txd.dxt.toc",
 "version": 420,
-"update_type": "exists",
+"update_type": "strong",
 "texture": "dxt",
 "archive": "",
 "size": 2376,
 "load_size": 2376,
-"hash": "B80061C0"
+"hash": "01DC9EC1"
 },
 {
 "name": "txd.etc.dat",
